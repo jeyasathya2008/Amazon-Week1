@@ -1,0 +1,23 @@
+# Day 1 – Programming Baseline Assessment
+
+**Challenges:** Amazon HackOn / Zoho Coding Challenges
+
+**Programming Language:** Python
+
+## Topics Practised
+1. Variables and data types
+2. Input and output
+3. Arithmetic operations
+4. Conditional statements
+5. Even and odd numbers
+6. For loops
+
+## Practical Work
+Created and executed a Python program demonstrating basic programming concepts and logical operations.
+
+## Evidence
+- Python source code: day1_baseline.py
+- Screenshot of program execution: [Attach screenshot]
+
+## Status
+Day 1 – Completed
